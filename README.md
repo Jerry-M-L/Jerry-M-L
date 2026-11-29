@@ -39,6 +39,21 @@ I care about the entire journey — understanding the problem, shaping the right
 
 <br/>
 
+### Selected work
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Mbongo](https://github.com/Jerry-M-L/Mbongo) · [live](https://mbongo-tau.vercel.app) | Point-of-sale, stock and invoicing software for shops in Central Africa, priced in FCFA | Next.js · Prisma · PostgreSQL |
+| [arbre-familial](https://github.com/Jerry-M-L/arbre-familial) | A three-generation family site: 3D scene, interactive tree, birthday calendar | Angular · Tailwind CSS |
+| [scolar-dashbord](https://github.com/Jerry-M-L/scolar-dashbord) | Admin dashboard for a school network: enrolment, staff, budget, role-based access and approval workflows | React · Vite · Tailwind CSS |
+| [portfolio-mlj](https://github.com/Jerry-M-L/portfolio-mlj) · [live](https://portfolio-mlj.vercel.app) | My portfolio | Next.js · Tailwind CSS |
+
+### Tech stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
+<br/>
+
 <div align="center">
   <h3>Have an idea worth building?</h3>
   <p>Let's turn it into something real.</p>
@@ -68,10 +83,6 @@ I care about the entire journey — understanding the problem, shaping the right
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://x.com/Lecreatif01" title="X">
   <img src="https://cdn.simpleicons.org/x/000000/FFFFFF" alt="X" width="32" height="32"/>
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/Jerry-M-L" title="GitHub">
-  <img src="https://cdn.simpleicons.org/github/181717/FFFFFF" alt="GitHub" width="32" height="32"/>
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://wa.me/23674021672" title="WhatsApp">
